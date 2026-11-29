@@ -1,8 +1,8 @@
 {
-    "versionCode":  23,
-    "versionName":  "1.22",
-    "apk":  "https://raw.githubusercontent.com/ANIPLEX-P/agenda-update/main/agenda-1.22.apk",
-    "sha256":  "493095046843b6d3f28608333e375f54e7b4ad7e43abf4f87331d9e973339635",
-    "size":  157586,
-    "notes":  "设置里能按「这周第几周」自动倒推学期第 1 周"
+    "versionCode":  24,
+    "versionName":  "1.23",
+    "apk":  "https://raw.githubusercontent.com/ANIPLEX-P/agenda-update/main/agenda-1.23.apk",
+    "sha256":  "7ac238af407abb87f2457dfdc23dc6c2c9d6176ff3e26434db7c2cc801573f51",
+    "size":  161682,
+    "notes":  "导入课表更宽松了：节次可以写开始时间（07:50）、星期1/周天 都认、@ 后面当教室、6-14双周 也认；认不出来时会列出认出的时间和教室，不再一行行报错"
 }
