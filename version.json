@@ -1,8 +1,8 @@
 {
-    "versionCode":  20,
-    "versionName":  "1.19",
-    "apk":  "https://raw.githubusercontent.com/ANIPLEX-P/agenda-update/main/agenda-1.19.apk",
-    "sha256":  "db17e432f8638651de408dbcc68b3a2b0bbba235a1c9b26f3528e1fea6416d41",
-    "size":  149109,
-    "notes":  "数据备份能导出成文件、从文件导入、直接分享出去"
+    "versionCode":  21,
+    "versionName":  "1.20",
+    "apk":  "https://raw.githubusercontent.com/ANIPLEX-P/agenda-update/main/agenda-1.20.apk",
+    "sha256":  "d5b34e98283764143ceed19fdb8ef9ee6387a91393b7cc7e2c8728a48d818a65",
+    "size":  153490,
+    "notes":  "新增桌面小组件：显示今天的课、待办和每日必做"
 }
