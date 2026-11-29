@@ -1,8 +1,8 @@
 {
-    "versionCode":  21,
-    "versionName":  "1.20",
-    "apk":  "https://raw.githubusercontent.com/ANIPLEX-P/agenda-update/main/agenda-1.20.apk",
-    "sha256":  "d5b34e98283764143ceed19fdb8ef9ee6387a91393b7cc7e2c8728a48d818a65",
-    "size":  153490,
-    "notes":  "新增桌面小组件：显示今天的课、待办和每日必做"
+    "versionCode":  23,
+    "versionName":  "1.22",
+    "apk":  "https://raw.githubusercontent.com/ANIPLEX-P/agenda-update/main/agenda-1.22.apk",
+    "sha256":  "493095046843b6d3f28608333e375f54e7b4ad7e43abf4f87331d9e973339635",
+    "size":  157586,
+    "notes":  "设置里能按「这周第几周」自动倒推学期第 1 周"
 }
