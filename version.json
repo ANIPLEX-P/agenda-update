@@ -1,8 +1,8 @@
 {
-    "versionCode":  18,
-    "versionName":  "1.17",
-    "apk":  "https://raw.githubusercontent.com/ANIPLEX-P/agenda-update/main/agenda-1.17.apk",
-    "sha256":  "5e0de636f53617507ec5a750719616c490f36312f5f640d951327b08b741ec9e",
+    "versionCode":  19,
+    "versionName":  "1.18",
+    "apk":  "https://raw.githubusercontent.com/ANIPLEX-P/agenda-update/main/agenda-1.18.apk",
+    "sha256":  "9b51c09969620e8f559663d1e8b7f82977a06a774dd164ccb9297cf26465a20d",
     "size":  145013,
-    "notes":  "新增「每日必做」：每天重置的清单，勾掉就记一天，可选到点提醒"
+    "notes":  "「每日必做」独立成一个标签页（今天 / 课表 / 每日 / 待办 / 目标），加了今日进度条"
 }
