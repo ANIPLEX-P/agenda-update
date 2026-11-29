@@ -1,8 +1,8 @@
 {
-    "versionCode":  19,
-    "versionName":  "1.18",
-    "apk":  "https://raw.githubusercontent.com/ANIPLEX-P/agenda-update/main/agenda-1.18.apk",
-    "sha256":  "9b51c09969620e8f559663d1e8b7f82977a06a774dd164ccb9297cf26465a20d",
-    "size":  145013,
-    "notes":  "「每日必做」独立成一个标签页（今天 / 课表 / 每日 / 待办 / 目标），加了今日进度条"
+    "versionCode":  20,
+    "versionName":  "1.19",
+    "apk":  "https://raw.githubusercontent.com/ANIPLEX-P/agenda-update/main/agenda-1.19.apk",
+    "sha256":  "db17e432f8638651de408dbcc68b3a2b0bbba235a1c9b26f3528e1fea6416d41",
+    "size":  149109,
+    "notes":  "数据备份能导出成文件、从文件导入、直接分享出去"
 }
