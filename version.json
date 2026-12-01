@@ -1,8 +1,8 @@
 {
-    "versionCode":  26,
-    "versionName":  "1.25",
-    "apk":  "https://raw.githubusercontent.com/ANIPLEX-P/agenda-update/main/agenda-1.25.apk",
-    "sha256":  "3441e099fbf3f8798b9e44370a410a582dee94d039731e1a1df25064b2c11dc6",
-    "size":  161682,
-    "notes":  "每日页加了打卡日历：按月看每天打了几件（全勤/部分/没打），点某天看明细"
+    "versionCode":  27,
+    "versionName":  "1.26",
+    "apk":  "https://raw.githubusercontent.com/ANIPLEX-P/agenda-update/main/agenda-1.26.apk",
+    "sha256":  "5fe394ce5f1c5e3525b4f91fc07d40d453529e2ea444e5ad81f5e565bf41664a",
+    "size":  165778,
+    "notes":  "课表截图识别（草稿）兼容 AI 的「1-2节」写法和 - 未知周次；占位空行自动丢掉"
 }
