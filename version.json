@@ -1,8 +1,8 @@
 {
-    "versionCode":  28,
-    "versionName":  "1.27",
-    "apk":  "https://raw.githubusercontent.com/ANIPLEX-P/agenda-update/main/agenda-1.27.apk",
-    "sha256":  "80087ded39bae45f802563cb19a2995ec43b5040f5869e1a47b39434f7cfb0d2",
+    "versionCode":  29,
+    "versionName":  "1.28",
+    "apk":  "https://raw.githubusercontent.com/ANIPLEX-P/agenda-update/main/agenda-1.28.apk",
+    "sha256":  "afc5cea818d90dc4341d4082a1cb5675208df1c2b31700964e8bbfb2b27bf95e",
     "size":  169874,
-    "notes":  "多周截图：一次选多张按周截图，自动推出每门课的周次；截图识别每天上限提到 60 次"
+    "notes":  "修好「一次选多张」：文件选择器现在真正允许多选（1.27 只能选一张）"
 }
