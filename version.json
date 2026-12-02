@@ -1,8 +1,8 @@
 {
-    "versionCode":  27,
-    "versionName":  "1.26",
-    "apk":  "https://raw.githubusercontent.com/ANIPLEX-P/agenda-update/main/agenda-1.26.apk",
-    "sha256":  "5fe394ce5f1c5e3525b4f91fc07d40d453529e2ea444e5ad81f5e565bf41664a",
-    "size":  165778,
-    "notes":  "课表截图识别（草稿）兼容 AI 的「1-2节」写法和 - 未知周次；占位空行自动丢掉"
+    "versionCode":  28,
+    "versionName":  "1.27",
+    "apk":  "https://raw.githubusercontent.com/ANIPLEX-P/agenda-update/main/agenda-1.27.apk",
+    "sha256":  "80087ded39bae45f802563cb19a2995ec43b5040f5869e1a47b39434f7cfb0d2",
+    "size":  169874,
+    "notes":  "多周截图：一次选多张按周截图，自动推出每门课的周次；截图识别每天上限提到 60 次"
 }
