@@ -1,8 +1,8 @@
 {
-    "versionCode":  33,
-    "versionName":  "1.32",
-    "apk":  "https://raw.githubusercontent.com/ANIPLEX-P/agenda-update/main/agenda-1.32.apk",
-    "sha256":  "fd189d2184d45ce768299bd7f3ff58e58bc41e7f99fc952f51804e4fc344ca5a",
+    "versionCode":  34,
+    "versionName":  "1.33",
+    "apk":  "https://raw.githubusercontent.com/ANIPLEX-P/agenda-update/main/agenda-1.33.apk",
+    "sha256":  "465ff145c501a50d693eed13063167f372f2c416efb18c79f67d6e4d4fc7f2df",
     "size":  174039,
-    "notes":  "修复了一些问题，用起来更顺一些"
+    "notes":  "早睡锁现在默认关闭，想用时再自己打开；修复了一些问题"
 }
