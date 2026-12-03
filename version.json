@@ -1,8 +1,8 @@
 {
-    "versionCode":  29,
-    "versionName":  "1.28",
-    "apk":  "https://raw.githubusercontent.com/ANIPLEX-P/agenda-update/main/agenda-1.28.apk",
-    "sha256":  "afc5cea818d90dc4341d4082a1cb5675208df1c2b31700964e8bbfb2b27bf95e",
-    "size":  169874,
-    "notes":  "修好「一次选多张」：文件选择器现在真正允许多选（1.27 只能选一张）"
+    "versionCode":  33,
+    "versionName":  "1.32",
+    "apk":  "https://raw.githubusercontent.com/ANIPLEX-P/agenda-update/main/agenda-1.32.apk",
+    "sha256":  "fd189d2184d45ce768299bd7f3ff58e58bc41e7f99fc952f51804e4fc344ca5a",
+    "size":  174039,
+    "notes":  "专注（番茄钟）先隐藏，界面上只剩早睡锁的严格模式"
 }
