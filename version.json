@@ -1,8 +1,8 @@
 {
-    "versionCode":  37,
-    "versionName":  "1.36",
-    "apk":  "https://raw.githubusercontent.com/ANIPLEX-P/agenda-update/main/agenda-1.36.apk",
-    "sha256":  "c1af5ca68ec9b8774e545e71c5eea2297124bc09b0d40b22d8b60148912551cd",
-    "size":  186327,
-    "notes":  "新增「锁机」：快速锁住手机专心做事，支持白名单应用、定时锁机和严格模式；设置里原来的早睡锁已移除"
+    "versionCode":  39,
+    "versionName":  "1.38",
+    "apk":  "https://raw.githubusercontent.com/ANIPLEX-P/agenda-update/main/agenda-1.38.apk",
+    "sha256":  "ecc0a8160bdb4a687fd7c7a41d51a5a51500b638603a0b86dbee9976dde095df",
+    "size":  190423,
+    "notes":  "锁机升级：新增「备用守护」（无障碍被系统收回也能把切走的 App 拉回来）、切走时用全屏遮罩挡住别的应用和小窗、打电话不再被误拦"
 }
