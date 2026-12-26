@@ -4,5 +4,5 @@
     "apk":  "https://raw.githubusercontent.com/ANIPLEX-P/agenda-update/main/agenda-1.39.apk",
     "sha256":  "5e8cc390061ff03e442423bd653bd443ae0c2863a9eb90901cbd31c7adfb9f17",
     "size":  190423,
-    "notes":  "修复锁机时屏幕上开小窗会反复黑屏、离开次数飙到几十次的问题；检测到小窗会自动连续按返回键把它关掉"
+    "notes":  "解决了一些已知问题"
 }
