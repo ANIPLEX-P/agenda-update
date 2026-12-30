@@ -1,8 +1,8 @@
 {
-    "versionCode":  42,
-    "versionName":  "1.41",
-    "apk":  "https://raw.githubusercontent.com/ANIPLEX-P/agenda-update/main/agenda-1.41.apk",
-    "sha256":  "c80fe2183cacf6780732fc0d88e0401ff2af827e6f17436cd51a9fcd505f56fe",
-    "size":  190423,
+    "versionCode":  43,
+    "versionName":  "1.42",
+    "apk":  "https://raw.githubusercontent.com/ANIPLEX-P/agenda-update/main/agenda-1.42.apk",
+    "sha256":  "9e89b046bf6614f837af68304b9199f0607fcf7445f4c90a28ea9cdfbf854c91",
+    "size":  194519,
     "notes":  "解决了一些已知问题"
 }
